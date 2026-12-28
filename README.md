@@ -2,6 +2,8 @@
 
 谢晓静　著｜清华大学出版社
 
+国内入口：[gitee.com/xiexiaojing/ai-terms-in-plain-chinese](https://gitee.com/xiexiaojing/ai-terms-in-plain-chinese)（GitHub 这份作镜像）。
+
 扫码或打开本页后，先下载 `主线练习包.zip`，解压，再读“从这里开始.txt”。
 
 这儿放的是**印在纸上没法用、得你自己动手才有意义**的那几样。
